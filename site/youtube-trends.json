@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "youtube-data-api-v3",
   "method": "recent_search_sample",
-  "generatedAt": "2026-12-07T23:50:31Z",
+  "generatedAt": "2026-12-08T21:57:11Z",
   "windowDays": 28,
   "freshForHours": 36,
   "trackedWeapons": 20,
@@ -12,144 +12,14 @@
   "notice": "Muestra equilibrada por semana durante 4 semanas; no equivale a uso dentro del juego.",
   "ranking": [
     {
-      "slug": "m4",
-      "name": "M4",
-      "image": "/weapons/mw4/warzone/m4.webp",
-      "videoCount": 115,
-      "creatorCount": 102,
-      "viewCount": 376685,
-      "newestPublishedAt": "2026-12-07T22:00:28Z",
-      "dailyVideos": [
-        {
-          "date": "2026-11-10",
-          "count": 0
-        },
-        {
-          "date": "2026-11-11",
-          "count": 0
-        },
-        {
-          "date": "2026-11-12",
-          "count": 0
-        },
-        {
-          "date": "2026-11-13",
-          "count": 0
-        },
-        {
-          "date": "2026-11-14",
-          "count": 0
-        },
-        {
-          "date": "2026-11-15",
-          "count": 1
-        },
-        {
-          "date": "2026-11-16",
-          "count": 31
-        },
-        {
-          "date": "2026-11-17",
-          "count": 0
-        },
-        {
-          "date": "2026-11-18",
-          "count": 0
-        },
-        {
-          "date": "2026-11-19",
-          "count": 0
-        },
-        {
-          "date": "2026-11-20",
-          "count": 0
-        },
-        {
-          "date": "2026-11-21",
-          "count": 0
-        },
-        {
-          "date": "2026-11-22",
-          "count": 9
-        },
-        {
-          "date": "2026-11-23",
-          "count": 17
-        },
-        {
-          "date": "2026-11-24",
-          "count": 0
-        },
-        {
-          "date": "2026-11-25",
-          "count": 0
-        },
-        {
-          "date": "2026-11-26",
-          "count": 0
-        },
-        {
-          "date": "2026-11-27",
-          "count": 0
-        },
-        {
-          "date": "2026-11-28",
-          "count": 1
-        },
-        {
-          "date": "2026-11-29",
-          "count": 11
-        },
-        {
-          "date": "2026-11-30",
-          "count": 11
-        },
-        {
-          "date": "2026-12-01",
-          "count": 0
-        },
-        {
-          "date": "2026-12-02",
-          "count": 0
-        },
-        {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
-          "date": "2026-12-04",
-          "count": 0
-        },
-        {
-          "date": "2026-12-05",
-          "count": 0
-        },
-        {
-          "date": "2026-12-06",
-          "count": 6
-        },
-        {
-          "date": "2026-12-07",
-          "count": 28
-        }
-      ],
-      "rank": 1,
-      "direction": "stable",
-      "deltaRank": 0
-    },
-    {
       "slug": "mosin-nagant",
       "name": "Mosin-Nagant",
       "image": "/weapons/mw4/warzone/mosin-nagant.webp",
-      "videoCount": 102,
-      "creatorCount": 87,
-      "viewCount": 330123,
-      "newestPublishedAt": "2026-12-07T13:13:33Z",
+      "videoCount": 121,
+      "creatorCount": 97,
+      "viewCount": 351261,
+      "newestPublishedAt": "2026-12-08T15:00:21Z",
       "dailyVideos": [
-        {
-          "date": "2026-11-10",
-          "count": 0
-        },
         {
           "date": "2026-11-11",
           "count": 0
@@ -172,11 +42,11 @@
         },
         {
           "date": "2026-11-16",
-          "count": 28
+          "count": 14
         },
         {
           "date": "2026-11-17",
-          "count": 0
+          "count": 22
         },
         {
           "date": "2026-11-18",
@@ -192,11 +62,11 @@
         },
         {
           "date": "2026-11-21",
-          "count": 1
+          "count": 0
         },
         {
           "date": "2026-11-22",
-          "count": 16
+          "count": 6
         },
         {
           "date": "2026-11-23",
@@ -204,7 +74,7 @@
         },
         {
           "date": "2026-11-24",
-          "count": 0
+          "count": 14
         },
         {
           "date": "2026-11-25",
@@ -224,7 +94,7 @@
         },
         {
           "date": "2026-11-29",
-          "count": 16
+          "count": 8
         },
         {
           "date": "2026-11-30",
@@ -232,7 +102,7 @@
         },
         {
           "date": "2026-12-01",
-          "count": 0
+          "count": 13
         },
         {
           "date": "2026-12-02",
@@ -248,7 +118,7 @@
         },
         {
           "date": "2026-12-05",
-          "count": 10
+          "count": 7
         },
         {
           "date": "2026-12-06",
@@ -257,25 +127,151 @@
         {
           "date": "2026-12-07",
           "count": 3
+        },
+        {
+          "date": "2026-12-08",
+          "count": 6
+        }
+      ],
+      "rank": 1,
+      "direction": "up",
+      "deltaRank": 1
+    },
+    {
+      "slug": "m4",
+      "name": "M4",
+      "image": "/weapons/mw4/warzone/m4.webp",
+      "videoCount": 122,
+      "creatorCount": 104,
+      "viewCount": 317408,
+      "newestPublishedAt": "2026-12-08T21:28:44Z",
+      "dailyVideos": [
+        {
+          "date": "2026-11-11",
+          "count": 0
+        },
+        {
+          "date": "2026-11-12",
+          "count": 0
+        },
+        {
+          "date": "2026-11-13",
+          "count": 0
+        },
+        {
+          "date": "2026-11-14",
+          "count": 0
+        },
+        {
+          "date": "2026-11-15",
+          "count": 0
+        },
+        {
+          "date": "2026-11-16",
+          "count": 0
+        },
+        {
+          "date": "2026-11-17",
+          "count": 30
+        },
+        {
+          "date": "2026-11-18",
+          "count": 0
+        },
+        {
+          "date": "2026-11-19",
+          "count": 0
+        },
+        {
+          "date": "2026-11-20",
+          "count": 0
+        },
+        {
+          "date": "2026-11-21",
+          "count": 0
+        },
+        {
+          "date": "2026-11-22",
+          "count": 0
+        },
+        {
+          "date": "2026-11-23",
+          "count": 10
+        },
+        {
+          "date": "2026-11-24",
+          "count": 18
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0
+        },
+        {
+          "date": "2026-11-26",
+          "count": 0
+        },
+        {
+          "date": "2026-11-27",
+          "count": 0
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0
+        },
+        {
+          "date": "2026-11-29",
+          "count": 1
+        },
+        {
+          "date": "2026-11-30",
+          "count": 12
+        },
+        {
+          "date": "2026-12-01",
+          "count": 14
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0
+        },
+        {
+          "date": "2026-12-03",
+          "count": 2
+        },
+        {
+          "date": "2026-12-04",
+          "count": 0
+        },
+        {
+          "date": "2026-12-05",
+          "count": 0
+        },
+        {
+          "date": "2026-12-06",
+          "count": 3
+        },
+        {
+          "date": "2026-12-07",
+          "count": 13
+        },
+        {
+          "date": "2026-12-08",
+          "count": 19
         }
       ],
       "rank": 2,
-      "direction": "stable",
-      "deltaRank": 0
+      "direction": "down",
+      "deltaRank": -1
     },
     {
       "slug": "csg-35",
       "name": "CSG-35",
       "image": "/weapons/mw4/warzone/csg-35.webp",
-      "videoCount": 95,
-      "creatorCount": 81,
-      "viewCount": 251882,
-      "newestPublishedAt": "2026-12-07T23:50:02Z",
+      "videoCount": 98,
+      "creatorCount": 85,
+      "viewCount": 289009,
+      "newestPublishedAt": "2026-12-08T21:12:42Z",
       "dailyVideos": [
-        {
-          "date": "2026-11-10",
-          "count": 0
-        },
         {
           "date": "2026-11-11",
           "count": 0
@@ -286,7 +282,7 @@
         },
         {
           "date": "2026-11-13",
-          "count": 6
+          "count": 0
         },
         {
           "date": "2026-11-14",
@@ -302,19 +298,19 @@
         },
         {
           "date": "2026-11-17",
-          "count": 0
-        },
-        {
-          "date": "2026-11-18",
-          "count": 2
-        },
-        {
-          "date": "2026-11-19",
           "count": 3
         },
         {
+          "date": "2026-11-18",
+          "count": 0
+        },
+        {
+          "date": "2026-11-19",
+          "count": 0
+        },
+        {
           "date": "2026-11-20",
-          "count": 6
+          "count": 5
         },
         {
           "date": "2026-11-21",
@@ -330,15 +326,15 @@
         },
         {
           "date": "2026-11-24",
-          "count": 0
+          "count": 5
         },
         {
           "date": "2026-11-25",
-          "count": 1
+          "count": 0
         },
         {
           "date": "2026-11-26",
-          "count": 1
+          "count": 0
         },
         {
           "date": "2026-11-27",
@@ -358,7 +354,7 @@
         },
         {
           "date": "2026-12-01",
-          "count": 0
+          "count": 3
         },
         {
           "date": "2026-12-02",
@@ -378,30 +374,30 @@
         },
         {
           "date": "2026-12-06",
-          "count": 8
+          "count": 0
         },
         {
           "date": "2026-12-07",
-          "count": 26
+          "count": 23
+        },
+        {
+          "date": "2026-12-08",
+          "count": 17
         }
       ],
       "rank": 3,
-      "direction": "up",
-      "deltaRank": 3
+      "direction": "stable",
+      "deltaRank": 0
     },
     {
-      "slug": "wz55-striga",
-      "name": "WZ.55 Striga",
-      "image": "/weapons/mw4/wz55-striga.avif",
-      "videoCount": 106,
-      "creatorCount": 90,
-      "viewCount": 243576,
-      "newestPublishedAt": "2026-12-07T17:38:39Z",
+      "slug": "axion",
+      "name": "Axion",
+      "image": "/weapons/mw4/warzone/axion.webp",
+      "videoCount": 97,
+      "creatorCount": 89,
+      "viewCount": 216570,
+      "newestPublishedAt": "2026-12-08T21:16:47Z",
       "dailyVideos": [
-        {
-          "date": "2026-11-10",
-          "count": 0
-        },
         {
           "date": "2026-11-11",
           "count": 0
@@ -420,15 +416,141 @@
         },
         {
           "date": "2026-11-15",
-          "count": 7
+          "count": 8
         },
         {
           "date": "2026-11-16",
-          "count": 25
+          "count": 7
         },
         {
           "date": "2026-11-17",
+          "count": 5
+        },
+        {
+          "date": "2026-11-18",
+          "count": 1
+        },
+        {
+          "date": "2026-11-19",
+          "count": 4
+        },
+        {
+          "date": "2026-11-20",
+          "count": 3
+        },
+        {
+          "date": "2026-11-21",
+          "count": 8
+        },
+        {
+          "date": "2026-11-22",
+          "count": 1
+        },
+        {
+          "date": "2026-11-23",
           "count": 0
+        },
+        {
+          "date": "2026-11-24",
+          "count": 1
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0
+        },
+        {
+          "date": "2026-11-26",
+          "count": 0
+        },
+        {
+          "date": "2026-11-27",
+          "count": 4
+        },
+        {
+          "date": "2026-11-28",
+          "count": 6
+        },
+        {
+          "date": "2026-11-29",
+          "count": 6
+        },
+        {
+          "date": "2026-11-30",
+          "count": 1
+        },
+        {
+          "date": "2026-12-01",
+          "count": 2
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0
+        },
+        {
+          "date": "2026-12-03",
+          "count": 0
+        },
+        {
+          "date": "2026-12-04",
+          "count": 0
+        },
+        {
+          "date": "2026-12-05",
+          "count": 0
+        },
+        {
+          "date": "2026-12-06",
+          "count": 0
+        },
+        {
+          "date": "2026-12-07",
+          "count": 6
+        },
+        {
+          "date": "2026-12-08",
+          "count": 34
+        }
+      ],
+      "rank": 4,
+      "direction": "up",
+      "deltaRank": 2
+    },
+    {
+      "slug": "han-86",
+      "name": "Han 86",
+      "image": "/weapons/mw4/warzone/han-86.webp",
+      "videoCount": 95,
+      "creatorCount": 69,
+      "viewCount": 195505,
+      "newestPublishedAt": "2026-12-08T19:00:21Z",
+      "dailyVideos": [
+        {
+          "date": "2026-11-11",
+          "count": 0
+        },
+        {
+          "date": "2026-11-12",
+          "count": 0
+        },
+        {
+          "date": "2026-11-13",
+          "count": 0
+        },
+        {
+          "date": "2026-11-14",
+          "count": 0
+        },
+        {
+          "date": "2026-11-15",
+          "count": 0
+        },
+        {
+          "date": "2026-11-16",
+          "count": 6
+        },
+        {
+          "date": "2026-11-17",
+          "count": 24
         },
         {
           "date": "2026-11-18",
@@ -444,11 +566,389 @@
         },
         {
           "date": "2026-11-21",
-          "count": 10
+          "count": 1
         },
         {
           "date": "2026-11-22",
+          "count": 6
+        },
+        {
+          "date": "2026-11-23",
+          "count": 4
+        },
+        {
+          "date": "2026-11-24",
+          "count": 12
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0
+        },
+        {
+          "date": "2026-11-26",
+          "count": 0
+        },
+        {
+          "date": "2026-11-27",
+          "count": 0
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0
+        },
+        {
+          "date": "2026-11-29",
+          "count": 2
+        },
+        {
+          "date": "2026-11-30",
+          "count": 10
+        },
+        {
+          "date": "2026-12-01",
+          "count": 8
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0
+        },
+        {
+          "date": "2026-12-03",
+          "count": 0
+        },
+        {
+          "date": "2026-12-04",
+          "count": 0
+        },
+        {
+          "date": "2026-12-05",
+          "count": 3
+        },
+        {
+          "date": "2026-12-06",
+          "count": 5
+        },
+        {
+          "date": "2026-12-07",
+          "count": 9
+        },
+        {
+          "date": "2026-12-08",
+          "count": 5
+        }
+      ],
+      "rank": 5,
+      "direction": "up",
+      "deltaRank": 3
+    },
+    {
+      "slug": "kg-7-vulcan",
+      "name": "KG-7 Vulcan",
+      "image": "/weapons/mw4/warzone/kg-7-vulcan.webp",
+      "videoCount": 90,
+      "creatorCount": 67,
+      "viewCount": 162601,
+      "newestPublishedAt": "2026-12-08T20:34:13Z",
+      "dailyVideos": [
+        {
+          "date": "2026-11-11",
+          "count": 0
+        },
+        {
+          "date": "2026-11-12",
+          "count": 0
+        },
+        {
+          "date": "2026-11-13",
+          "count": 0
+        },
+        {
+          "date": "2026-11-14",
+          "count": 0
+        },
+        {
+          "date": "2026-11-15",
+          "count": 5
+        },
+        {
+          "date": "2026-11-16",
           "count": 7
+        },
+        {
+          "date": "2026-11-17",
+          "count": 10
+        },
+        {
+          "date": "2026-11-18",
+          "count": 0
+        },
+        {
+          "date": "2026-11-19",
+          "count": 0
+        },
+        {
+          "date": "2026-11-20",
+          "count": 0
+        },
+        {
+          "date": "2026-11-21",
+          "count": 4
+        },
+        {
+          "date": "2026-11-22",
+          "count": 8
+        },
+        {
+          "date": "2026-11-23",
+          "count": 4
+        },
+        {
+          "date": "2026-11-24",
+          "count": 2
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0
+        },
+        {
+          "date": "2026-11-26",
+          "count": 0
+        },
+        {
+          "date": "2026-11-27",
+          "count": 0
+        },
+        {
+          "date": "2026-11-28",
+          "count": 6
+        },
+        {
+          "date": "2026-11-29",
+          "count": 8
+        },
+        {
+          "date": "2026-11-30",
+          "count": 5
+        },
+        {
+          "date": "2026-12-01",
+          "count": 6
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0
+        },
+        {
+          "date": "2026-12-03",
+          "count": 0
+        },
+        {
+          "date": "2026-12-04",
+          "count": 0
+        },
+        {
+          "date": "2026-12-05",
+          "count": 8
+        },
+        {
+          "date": "2026-12-06",
+          "count": 4
+        },
+        {
+          "date": "2026-12-07",
+          "count": 4
+        },
+        {
+          "date": "2026-12-08",
+          "count": 9
+        }
+      ],
+      "rank": 6,
+      "direction": "down",
+      "deltaRank": -1
+    },
+    {
+      "slug": "ppsh-41",
+      "name": "PPSh-41",
+      "image": "/weapons/mw4/ppsh-41.avif",
+      "videoCount": 93,
+      "creatorCount": 79,
+      "viewCount": 151158,
+      "newestPublishedAt": "2026-12-08T21:30:21Z",
+      "dailyVideos": [
+        {
+          "date": "2026-11-11",
+          "count": 0
+        },
+        {
+          "date": "2026-11-12",
+          "count": 0
+        },
+        {
+          "date": "2026-11-13",
+          "count": 6
+        },
+        {
+          "date": "2026-11-14",
+          "count": 0
+        },
+        {
+          "date": "2026-11-15",
+          "count": 4
+        },
+        {
+          "date": "2026-11-16",
+          "count": 3
+        },
+        {
+          "date": "2026-11-17",
+          "count": 3
+        },
+        {
+          "date": "2026-11-18",
+          "count": 1
+        },
+        {
+          "date": "2026-11-19",
+          "count": 0
+        },
+        {
+          "date": "2026-11-20",
+          "count": 3
+        },
+        {
+          "date": "2026-11-21",
+          "count": 0
+        },
+        {
+          "date": "2026-11-22",
+          "count": 4
+        },
+        {
+          "date": "2026-11-23",
+          "count": 2
+        },
+        {
+          "date": "2026-11-24",
+          "count": 3
+        },
+        {
+          "date": "2026-11-25",
+          "count": 2
+        },
+        {
+          "date": "2026-11-26",
+          "count": 3
+        },
+        {
+          "date": "2026-11-27",
+          "count": 3
+        },
+        {
+          "date": "2026-11-28",
+          "count": 4
+        },
+        {
+          "date": "2026-11-29",
+          "count": 5
+        },
+        {
+          "date": "2026-11-30",
+          "count": 3
+        },
+        {
+          "date": "2026-12-01",
+          "count": 1
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0
+        },
+        {
+          "date": "2026-12-03",
+          "count": 1
+        },
+        {
+          "date": "2026-12-04",
+          "count": 2
+        },
+        {
+          "date": "2026-12-05",
+          "count": 0
+        },
+        {
+          "date": "2026-12-06",
+          "count": 11
+        },
+        {
+          "date": "2026-12-07",
+          "count": 18
+        },
+        {
+          "date": "2026-12-08",
+          "count": 11
+        }
+      ],
+      "rank": 7,
+      "direction": "up",
+      "deltaRank": 2
+    },
+    {
+      "slug": "wz55-striga",
+      "name": "WZ.55 Striga",
+      "image": "/weapons/mw4/wz55-striga.avif",
+      "videoCount": 112,
+      "creatorCount": 95,
+      "viewCount": 108647,
+      "newestPublishedAt": "2026-12-08T20:07:16Z",
+      "dailyVideos": [
+        {
+          "date": "2026-11-11",
+          "count": 0
+        },
+        {
+          "date": "2026-11-12",
+          "count": 0
+        },
+        {
+          "date": "2026-11-13",
+          "count": 0
+        },
+        {
+          "date": "2026-11-14",
+          "count": 0
+        },
+        {
+          "date": "2026-11-15",
+          "count": 0
+        },
+        {
+          "date": "2026-11-16",
+          "count": 18
+        },
+        {
+          "date": "2026-11-17",
+          "count": 16
+        },
+        {
+          "date": "2026-11-18",
+          "count": 0
+        },
+        {
+          "date": "2026-11-19",
+          "count": 0
+        },
+        {
+          "date": "2026-11-20",
+          "count": 0
+        },
+        {
+          "date": "2026-11-21",
+          "count": 0
+        },
+        {
+          "date": "2026-11-22",
+          "count": 6
         },
         {
           "date": "2026-11-23",
@@ -456,7 +956,7 @@
         },
         {
           "date": "2026-11-24",
-          "count": 0
+          "count": 8
         },
         {
           "date": "2026-11-25",
@@ -476,573 +976,69 @@
         },
         {
           "date": "2026-11-29",
-          "count": 9
+          "count": 0
         },
         {
           "date": "2026-11-30",
-          "count": 10
+          "count": 8
         },
         {
           "date": "2026-12-01",
-          "count": 0
-        },
-        {
-          "date": "2026-12-02",
-          "count": 2
-        },
-        {
-          "date": "2026-12-03",
-          "count": 2
-        },
-        {
-          "date": "2026-12-04",
-          "count": 8
-        },
-        {
-          "date": "2026-12-05",
-          "count": 3
-        },
-        {
-          "date": "2026-12-06",
-          "count": 4
-        },
-        {
-          "date": "2026-12-07",
-          "count": 4
-        }
-      ],
-      "rank": 4,
-      "direction": "down",
-      "deltaRank": -1
-    },
-    {
-      "slug": "kg-7-vulcan",
-      "name": "KG-7 Vulcan",
-      "image": "/weapons/mw4/warzone/kg-7-vulcan.webp",
-      "videoCount": 92,
-      "creatorCount": 65,
-      "viewCount": 233590,
-      "newestPublishedAt": "2026-12-07T22:25:08Z",
-      "dailyVideos": [
-        {
-          "date": "2026-11-10",
-          "count": 0
-        },
-        {
-          "date": "2026-11-11",
-          "count": 0
-        },
-        {
-          "date": "2026-11-12",
-          "count": 0
-        },
-        {
-          "date": "2026-11-13",
-          "count": 3
-        },
-        {
-          "date": "2026-11-14",
-          "count": 9
-        },
-        {
-          "date": "2026-11-15",
-          "count": 6
-        },
-        {
-          "date": "2026-11-16",
-          "count": 7
-        },
-        {
-          "date": "2026-11-17",
-          "count": 0
-        },
-        {
-          "date": "2026-11-18",
-          "count": 0
-        },
-        {
-          "date": "2026-11-19",
-          "count": 0
-        },
-        {
-          "date": "2026-11-20",
-          "count": 0
-        },
-        {
-          "date": "2026-11-21",
-          "count": 5
-        },
-        {
-          "date": "2026-11-22",
-          "count": 8
-        },
-        {
-          "date": "2026-11-23",
-          "count": 4
-        },
-        {
-          "date": "2026-11-24",
-          "count": 0
-        },
-        {
-          "date": "2026-11-25",
-          "count": 0
-        },
-        {
-          "date": "2026-11-26",
-          "count": 1
-        },
-        {
-          "date": "2026-11-27",
-          "count": 4
-        },
-        {
-          "date": "2026-11-28",
-          "count": 6
-        },
-        {
-          "date": "2026-11-29",
-          "count": 8
-        },
-        {
-          "date": "2026-11-30",
-          "count": 5
-        },
-        {
-          "date": "2026-12-01",
-          "count": 0
-        },
-        {
-          "date": "2026-12-02",
-          "count": 5
-        },
-        {
-          "date": "2026-12-03",
-          "count": 2
-        },
-        {
-          "date": "2026-12-04",
-          "count": 3
-        },
-        {
-          "date": "2026-12-05",
-          "count": 8
-        },
-        {
-          "date": "2026-12-06",
-          "count": 4
-        },
-        {
-          "date": "2026-12-07",
-          "count": 4
-        }
-      ],
-      "rank": 5,
-      "direction": "up",
-      "deltaRank": 2
-    },
-    {
-      "slug": "axion",
-      "name": "Axion",
-      "image": "/weapons/mw4/warzone/axion.webp",
-      "videoCount": 89,
-      "creatorCount": 80,
-      "viewCount": 224958,
-      "newestPublishedAt": "2026-12-07T23:45:06Z",
-      "dailyVideos": [
-        {
-          "date": "2026-11-10",
-          "count": 0
-        },
-        {
-          "date": "2026-11-11",
-          "count": 0
-        },
-        {
-          "date": "2026-11-12",
-          "count": 0
-        },
-        {
-          "date": "2026-11-13",
-          "count": 0
-        },
-        {
-          "date": "2026-11-14",
-          "count": 1
-        },
-        {
-          "date": "2026-11-15",
-          "count": 8
-        },
-        {
-          "date": "2026-11-16",
-          "count": 7
-        },
-        {
-          "date": "2026-11-17",
-          "count": 0
-        },
-        {
-          "date": "2026-11-18",
-          "count": 3
-        },
-        {
-          "date": "2026-11-19",
-          "count": 4
-        },
-        {
-          "date": "2026-11-20",
-          "count": 3
-        },
-        {
-          "date": "2026-11-21",
-          "count": 8
-        },
-        {
-          "date": "2026-11-22",
-          "count": 1
-        },
-        {
-          "date": "2026-11-23",
-          "count": 0
-        },
-        {
-          "date": "2026-11-24",
-          "count": 0
-        },
-        {
-          "date": "2026-11-25",
-          "count": 0
-        },
-        {
-          "date": "2026-11-26",
-          "count": 2
-        },
-        {
-          "date": "2026-11-27",
-          "count": 4
-        },
-        {
-          "date": "2026-11-28",
-          "count": 5
-        },
-        {
-          "date": "2026-11-29",
-          "count": 6
-        },
-        {
-          "date": "2026-11-30",
-          "count": 1
-        },
-        {
-          "date": "2026-12-01",
-          "count": 0
-        },
-        {
-          "date": "2026-12-02",
-          "count": 0
-        },
-        {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
-          "date": "2026-12-04",
-          "count": 0
-        },
-        {
-          "date": "2026-12-05",
-          "count": 0
-        },
-        {
-          "date": "2026-12-06",
-          "count": 0
-        },
-        {
-          "date": "2026-12-07",
-          "count": 36
-        }
-      ],
-      "rank": 6,
-      "direction": "up",
-      "deltaRank": 3
-    },
-    {
-      "slug": "cronen-osprey",
-      "name": "Cronen Osprey",
-      "image": "/weapons/mw4/warzone/cronen-osprey.webp",
-      "videoCount": 118,
-      "creatorCount": 108,
-      "viewCount": 215141,
-      "newestPublishedAt": "2026-12-07T23:00:23Z",
-      "dailyVideos": [
-        {
-          "date": "2026-11-10",
-          "count": 0
-        },
-        {
-          "date": "2026-11-11",
-          "count": 0
-        },
-        {
-          "date": "2026-11-12",
-          "count": 0
-        },
-        {
-          "date": "2026-11-13",
-          "count": 0
-        },
-        {
-          "date": "2026-11-14",
-          "count": 0
-        },
-        {
-          "date": "2026-11-15",
-          "count": 0
-        },
-        {
-          "date": "2026-11-16",
-          "count": 39
-        },
-        {
-          "date": "2026-11-17",
-          "count": 0
-        },
-        {
-          "date": "2026-11-18",
-          "count": 0
-        },
-        {
-          "date": "2026-11-19",
-          "count": 0
-        },
-        {
-          "date": "2026-11-20",
-          "count": 0
-        },
-        {
-          "date": "2026-11-21",
-          "count": 0
-        },
-        {
-          "date": "2026-11-22",
-          "count": 4
-        },
-        {
-          "date": "2026-11-23",
           "count": 18
         },
         {
-          "date": "2026-11-24",
-          "count": 0
-        },
-        {
-          "date": "2026-11-25",
-          "count": 0
-        },
-        {
-          "date": "2026-11-26",
-          "count": 0
-        },
-        {
-          "date": "2026-11-27",
-          "count": 0
-        },
-        {
-          "date": "2026-11-28",
-          "count": 0
-        },
-        {
-          "date": "2026-11-29",
-          "count": 4
-        },
-        {
-          "date": "2026-11-30",
-          "count": 22
-        },
-        {
-          "date": "2026-12-01",
-          "count": 0
-        },
-        {
           "date": "2026-12-02",
           "count": 0
         },
         {
           "date": "2026-12-03",
+          "count": 0
+        },
+        {
+          "date": "2026-12-04",
+          "count": 8
+        },
+        {
+          "date": "2026-12-05",
+          "count": 3
+        },
+        {
+          "date": "2026-12-06",
+          "count": 4
+        },
+        {
+          "date": "2026-12-07",
           "count": 1
         },
         {
-          "date": "2026-12-04",
-          "count": 4
-        },
-        {
-          "date": "2026-12-05",
-          "count": 9
-        },
-        {
-          "date": "2026-12-06",
+          "date": "2026-12-08",
           "count": 7
-        },
-        {
-          "date": "2026-12-07",
-          "count": 10
-        }
-      ],
-      "rank": 7,
-      "direction": "down",
-      "deltaRank": -2
-    },
-    {
-      "slug": "han-86",
-      "name": "Han 86",
-      "image": "/weapons/mw4/warzone/han-86.webp",
-      "videoCount": 80,
-      "creatorCount": 71,
-      "viewCount": 201898,
-      "newestPublishedAt": "2026-12-07T20:00:07Z",
-      "dailyVideos": [
-        {
-          "date": "2026-11-10",
-          "count": 0
-        },
-        {
-          "date": "2026-11-11",
-          "count": 0
-        },
-        {
-          "date": "2026-11-12",
-          "count": 0
-        },
-        {
-          "date": "2026-11-13",
-          "count": 0
-        },
-        {
-          "date": "2026-11-14",
-          "count": 0
-        },
-        {
-          "date": "2026-11-15",
-          "count": 8
-        },
-        {
-          "date": "2026-11-16",
-          "count": 12
-        },
-        {
-          "date": "2026-11-17",
-          "count": 0
-        },
-        {
-          "date": "2026-11-18",
-          "count": 0
-        },
-        {
-          "date": "2026-11-19",
-          "count": 0
-        },
-        {
-          "date": "2026-11-20",
-          "count": 2
-        },
-        {
-          "date": "2026-11-21",
-          "count": 5
-        },
-        {
-          "date": "2026-11-22",
-          "count": 6
-        },
-        {
-          "date": "2026-11-23",
-          "count": 4
-        },
-        {
-          "date": "2026-11-24",
-          "count": 0
-        },
-        {
-          "date": "2026-11-25",
-          "count": 0
-        },
-        {
-          "date": "2026-11-26",
-          "count": 0
-        },
-        {
-          "date": "2026-11-27",
-          "count": 0
-        },
-        {
-          "date": "2026-11-28",
-          "count": 8
-        },
-        {
-          "date": "2026-11-29",
-          "count": 3
-        },
-        {
-          "date": "2026-11-30",
-          "count": 10
-        },
-        {
-          "date": "2026-12-01",
-          "count": 0
-        },
-        {
-          "date": "2026-12-02",
-          "count": 3
-        },
-        {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
-          "date": "2026-12-04",
-          "count": 2
-        },
-        {
-          "date": "2026-12-05",
-          "count": 3
-        },
-        {
-          "date": "2026-12-06",
-          "count": 5
-        },
-        {
-          "date": "2026-12-07",
-          "count": 9
         }
       ],
       "rank": 8,
-      "direction": "stable",
-      "deltaRank": 0
+      "direction": "down",
+      "deltaRank": -4
     },
     {
-      "slug": "ppsh-41",
-      "name": "PPSh-41",
-      "image": "/weapons/mw4/ppsh-41.avif",
-      "videoCount": 92,
-      "creatorCount": 77,
-      "viewCount": 169889,
-      "newestPublishedAt": "2026-12-07T20:22:20Z",
+      "slug": "vel-46",
+      "name": "VEL 46",
+      "image": "/weapons/mw4/warzone/vel-46.webp",
+      "videoCount": 132,
+      "creatorCount": 111,
+      "viewCount": 102460,
+      "newestPublishedAt": "2026-12-08T21:18:42Z",
       "dailyVideos": [
-        {
-          "date": "2026-11-10",
-          "count": 0
-        },
         {
           "date": "2026-11-11",
           "count": 0
         },
         {
           "date": "2026-11-12",
-          "count": 4
+          "count": 0
         },
         {
           "date": "2026-11-13",
-          "count": 6
+          "count": 0
         },
         {
           "date": "2026-11-14",
@@ -1050,19 +1046,19 @@
         },
         {
           "date": "2026-11-15",
-          "count": 4
+          "count": 0
         },
         {
           "date": "2026-11-16",
-          "count": 3
+          "count": 11
         },
         {
           "date": "2026-11-17",
-          "count": 3
+          "count": 22
         },
         {
           "date": "2026-11-18",
-          "count": 1
+          "count": 0
         },
         {
           "date": "2026-11-19",
@@ -1070,7 +1066,7 @@
         },
         {
           "date": "2026-11-20",
-          "count": 3
+          "count": 0
         },
         {
           "date": "2026-11-21",
@@ -1078,43 +1074,43 @@
         },
         {
           "date": "2026-11-22",
-          "count": 4
+          "count": 0
         },
         {
           "date": "2026-11-23",
-          "count": 2
+          "count": 9
         },
         {
           "date": "2026-11-24",
-          "count": 3
+          "count": 22
         },
         {
           "date": "2026-11-25",
-          "count": 2
+          "count": 0
         },
         {
           "date": "2026-11-26",
-          "count": 3
+          "count": 0
         },
         {
           "date": "2026-11-27",
-          "count": 3
+          "count": 0
         },
         {
           "date": "2026-11-28",
-          "count": 4
+          "count": 0
         },
         {
           "date": "2026-11-29",
-          "count": 5
+          "count": 0
         },
         {
           "date": "2026-11-30",
-          "count": 3
+          "count": 12
         },
         {
           "date": "2026-12-01",
-          "count": 0
+          "count": 21
         },
         {
           "date": "2026-12-02",
@@ -1126,19 +1122,23 @@
         },
         {
           "date": "2026-12-04",
-          "count": 1
+          "count": 0
         },
         {
           "date": "2026-12-05",
-          "count": 5
+          "count": 4
         },
         {
           "date": "2026-12-06",
-          "count": 17
+          "count": 5
         },
         {
           "date": "2026-12-07",
-          "count": 16
+          "count": 14
+        },
+        {
+          "date": "2026-12-08",
+          "count": 12
         }
       ],
       "rank": 9,
@@ -1146,18 +1146,14 @@
       "deltaRank": 1
     },
     {
-      "slug": "vel-46",
-      "name": "VEL 46",
-      "image": "/weapons/mw4/warzone/vel-46.webp",
-      "videoCount": 113,
-      "creatorCount": 101,
-      "viewCount": 97573,
-      "newestPublishedAt": "2026-12-07T23:03:19Z",
+      "slug": "cronen-osprey",
+      "name": "Cronen Osprey",
+      "image": "/weapons/mw4/warzone/cronen-osprey.webp",
+      "videoCount": 114,
+      "creatorCount": 109,
+      "viewCount": 79658,
+      "newestPublishedAt": "2026-12-08T19:00:21Z",
       "dailyVideos": [
-        {
-          "date": "2026-11-10",
-          "count": 0
-        },
         {
           "date": "2026-11-11",
           "count": 0
@@ -1176,15 +1172,15 @@
         },
         {
           "date": "2026-11-15",
-          "count": 6
+          "count": 0
         },
         {
           "date": "2026-11-16",
-          "count": 25
+          "count": 1
         },
         {
           "date": "2026-11-17",
-          "count": 0
+          "count": 31
         },
         {
           "date": "2026-11-18",
@@ -1200,19 +1196,19 @@
         },
         {
           "date": "2026-11-21",
-          "count": 2
+          "count": 0
         },
         {
           "date": "2026-11-22",
-          "count": 12
+          "count": 0
         },
         {
           "date": "2026-11-23",
-          "count": 12
+          "count": 4
         },
         {
           "date": "2026-11-24",
-          "count": 0
+          "count": 19
         },
         {
           "date": "2026-11-25",
@@ -1232,15 +1228,15 @@
         },
         {
           "date": "2026-11-29",
-          "count": 11
+          "count": 0
         },
         {
           "date": "2026-11-30",
-          "count": 14
+          "count": 7
         },
         {
           "date": "2026-12-01",
-          "count": 0
+          "count": 25
         },
         {
           "date": "2026-12-02",
@@ -1252,42 +1248,31 @@
         },
         {
           "date": "2026-12-04",
-          "count": 6
+          "count": 2
         },
         {
           "date": "2026-12-05",
-          "count": 4
+          "count": 3
         },
         {
           "date": "2026-12-06",
-          "count": 5
+          "count": 7
         },
         {
           "date": "2026-12-07",
-          "count": 16
+          "count": 10
+        },
+        {
+          "date": "2026-12-08",
+          "count": 5
         }
       ],
       "rank": 10,
       "direction": "down",
-      "deltaRank": -6
+      "deltaRank": -3
     }
   ],
   "history": [
-    {
-      "generatedAt": "2026-11-24T20:40:43Z",
-      "positions": {
-        "mosin-nagant": 1,
-        "cronen-osprey": 2,
-        "m4": 3,
-        "iso-nightshade": 4,
-        "vel-46": 5,
-        "han-86": 6,
-        "axion": 7,
-        "csg-35": 8,
-        "x-58-nyx": 9,
-        "kg-7-vulcan": 10
-      }
-    },
     {
       "generatedAt": "2026-11-25T19:57:08Z",
       "positions": {
@@ -1466,6 +1451,21 @@
         "han-86": 8,
         "ppsh-41": 9,
         "vel-46": 10
+      }
+    },
+    {
+      "generatedAt": "2026-12-08T21:57:11Z",
+      "positions": {
+        "mosin-nagant": 1,
+        "m4": 2,
+        "csg-35": 3,
+        "axion": 4,
+        "han-86": 5,
+        "kg-7-vulcan": 6,
+        "ppsh-41": 7,
+        "wz55-striga": 8,
+        "vel-46": 9,
+        "cronen-osprey": 10
       }
     }
   ]
