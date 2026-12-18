@@ -2,40 +2,22 @@
   "schemaVersion": 1,
   "status": "ok",
   "language": "es",
-  "generado": "2026-12-18T19:51:15Z",
+  "generado": "2026-12-18T23:14:17Z",
   "streams": [
     {
       "login": "deusamir",
       "name": "deusamir",
       "title": "TORNEO x $40,000 🏆 PANTANO MAÑANERO 🐸 VIBRANDO ALTO ⚡",
-      "viewers": 1170,
+      "viewers": 1340,
       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_deusamir-440x248.jpg",
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/6db1417f-99a5-4fc3-9ead-55f3a0152e63-profile_image-300x300.png",
-      "game": "Call of Duty: Warzone"
-    },
-    {
-      "login": "titopower_",
-      "name": "TitoPower_",
-      "title": "🔴LIVE |FRENA A JUGAR WZ DESDE PS5 🇩🇴",
-      "viewers": 148,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_titopower_-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/86e791e0-aa72-41fd-a160-e57bda92f260-profile_image-300x300.png",
-      "game": "Call of Duty: Warzone"
-    },
-    {
-      "login": "viperr97",
-      "name": "Viperr97",
-      "title": "🚨 [DROPS] DAME MÁS SBMM, NUNCA ES SUFICIENTE PARA MI | !meta !gamesir !noxar",
-      "viewers": 83,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_viperr97-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/2af8e821-8db8-4ccc-9766-3299d4e741ac-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     },
     {
       "login": "winghaven",
       "name": "Winghaven",
       "title": "🔴 TORNEOS DE WARZONE 24/7 - ROAD TO MUNDIAL 2027 !cine !torneo",
-      "viewers": 76,
+      "viewers": 78,
       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_winghaven-440x248.jpg",
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/winghaven-profile_image-e460c2f839357ebb-300x300.jpeg",
       "game": "Call of Duty: Warzone"
@@ -43,73 +25,91 @@
     {
       "login": "javiix__",
       "name": "Javiix__",
-      "title": "challs/tournaments !mando !sens !opti",
-      "viewers": 53,
+      "title": "400$ GTD CK 2v2 W ISFREDDY  !mando !sens !opti",
+      "viewers": 67,
       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_javiix__-440x248.jpg",
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/93cd243f-0eba-4e63-9c8a-f6fc9cef074a-profile_image-300x300.png",
-      "game": "Call of Duty: Warzone"
-    },
-    {
-      "login": "eldreamstv",
-      "name": "eldreamstv",
-      "title": "EXTENSIBLE🔥NO 3 BOX LOBBYES / TOP #1 SOLOS VS SOLOS.🔥",
-      "viewers": 41,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_eldreamstv-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1f555215-1a67-49e4-b6d5-dc6b8a88aca6-profile_image-300x300.png",
-      "game": "Call of Duty: Warzone"
-    },
-    {
-      "login": "kiir745",
-      "name": "KiiR745",
-      "title": "SOLOS BR?",
-      "viewers": 31,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kiir745-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/58091265-4a1b-401f-a71d-1939368afc2e-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     },
     {
       "login": "vnetodz",
       "name": "vNetodz",
       "title": "2v2s 🦇 | !Redes !Playlist",
-      "viewers": 30,
+      "viewers": 46,
       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vnetodz-440x248.jpg",
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/bbcdfdb1-51ce-41d4-92d2-9243059d3ba1-profile_image-300x300.png",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "alvaritoisgod",
+      "name": "alvaritoisgod",
+      "title": "2v2 tournaments !alvarito",
+      "viewers": 41,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alvaritoisgod-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/be6baf5d-7ec0-4540-b6db-cbc2df975606-profile_image-300x300.png",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "pandatvmx",
+      "name": "PandaTvMx",
+      "title": "TORNEOS 2V2 X $$$| [ESP/ENG] | 2k STREAM",
+      "viewers": 27,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pandatvmx-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/11f92752-8c57-41d8-a1ae-cab76a43a8c6-profile_image-300x300.png",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "flopardo39",
+      "name": "flopardo39",
+      "title": "DIA 2 UTILIZANDO EL CRONUZ QUE ME PRESTARON",
+      "viewers": 17,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_flopardo39-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a59ae08e-9f69-40aa-916c-827ce7b09705-profile_image-300x300.png",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "asisgud",
+      "name": "asisgud",
+      "title": "Torneo 2v2 $400 GTD w/ Slifer I #ON? 💛",
+      "viewers": 13,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asisgud-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/7b4058c6-6662-4e79-ba01-c6c862fca014-profile_image-300x300.jpeg",
       "game": "Call of Duty: Warzone"
     },
     {
       "login": "mamadisim0o",
       "name": "mamadisim0o",
       "title": "BR + IVO 😎🍺....WZ....😎....@mamadisim0o .....🇪🇸🇪🇸🇪🇸",
-      "viewers": 18,
+      "viewers": 12,
       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mamadisim0o-440x248.jpg",
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a45c5eeb-e682-455e-8bb5-9324ca82f9ac-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     },
     {
-      "login": "lawlet_",
-      "name": "LAWLET_",
-      "title": "TORNEITOS - BEST DOMINICAN PLAYER | Blink Respawn 2 TIMES LAN CHAMP | !sense !hacks",
-      "viewers": 14,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lawlet_-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/77f0a2a3-db45-4cd8-b42f-53786161d18f-profile_image-300x300.png",
-      "game": "Call of Duty: Warzone"
-    },
-    {
-      "login": "pollojeri",
-      "name": "PolloJeri",
-      "title": "🔥Challs / Tournaments | !boost !Monitor !Pc !Mando !sens",
+      "login": "thecyberneticgames",
+      "name": "thecyberneticgames",
+      "title": "Repetición-WARZONE 4 | 🌃 Warzone nocturno | música suave y buen rollo 🎶🌙🎮🫶",
       "viewers": 10,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pollojeri-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/31b27e87-6e39-4a64-b769-57aa4e959462-profile_image-300x300.jpeg",
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thecyberneticgames-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8a443e56-948e-42b9-9725-de7065cae87d-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     },
     {
-      "login": "keeoss_",
-      "name": "keeoss_",
-      "title": "🎮 SOLOS/QUADS EN WARZONE  🔥 I !pc !yt !sens",
-      "viewers": 9,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_keeoss_-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/dfd8ddbf-6064-42f9-9a00-b16d0d179ae8-profile_image-300x300.jpeg",
+      "login": "cintaland",
+      "name": "Cintaland",
+      "title": "🔴 WARZONE | Manqueamos fuerte, looteamos mejor y nos reímos de nuestra desgracia 🤟🏼🔥 ¿Te apuntas al caos?",
+      "viewers": 10,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cintaland-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/37add352-c28f-4a76-854b-bc34a682258d-profile_image-300x300.jpeg",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "soydanielpiedra",
+      "name": "soydanielpiedra",
+      "title": "MW4 Gratis 3 días yo Jugaré WZ",
+      "viewers": 6,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_soydanielpiedra-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/cfb95102-f38e-42e1-ac1f-570bebba3d34-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     }
   ]
