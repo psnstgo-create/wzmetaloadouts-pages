@@ -2,33 +2,33 @@
   "schemaVersion": 1,
   "status": "ok",
   "language": "es",
-  "generado": "2026-12-20T16:04:06Z",
+  "generado": "2026-12-20T19:58:10Z",
   "streams": [
-    {
-      "login": "winghaven",
-      "name": "Winghaven",
-      "title": "🔴 TORNEOS DE WARZONE 24/7 - ROAD TO MUNDIAL 2027 !cine !torneo",
-      "viewers": 107,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_winghaven-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/winghaven-profile_image-e460c2f839357ebb-300x300.jpeg",
-      "game": "Call of Duty: Warzone"
-    },
     {
       "login": "javiix__",
       "name": "Javiix__",
       "title": "challs/tournaments !mando !sens !opti",
-      "viewers": 82,
+      "viewers": 113,
       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_javiix__-440x248.jpg",
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/93cd243f-0eba-4e63-9c8a-f6fc9cef074a-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     },
     {
-      "login": "keeoss_",
-      "name": "keeoss_",
-      "title": "❄️ ALERTAS NUEVAS + VIBRA NAVIDEÑA 🎁 | Warzone Solo vs Squad 🔫 | !pc !sens !meta",
-      "viewers": 15,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_keeoss_-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/dfd8ddbf-6064-42f9-9a00-b16d0d179ae8-profile_image-300x300.jpeg",
+      "login": "winghaven",
+      "name": "Winghaven",
+      "title": "🔴 TORNEOS DE WARZONE 24/7 - ROAD TO MUNDIAL 2027 !cine !torneo",
+      "viewers": 96,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_winghaven-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/winghaven-profile_image-e460c2f839357ebb-300x300.jpeg",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "kiir745",
+      "name": "KiiR745",
+      "title": "El unico que apunta de mi lobby",
+      "viewers": 19,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kiir745-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/58091265-4a1b-401f-a71d-1939368afc2e-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     },
     {
@@ -41,75 +41,75 @@
       "game": "Call of Duty: Warzone"
     },
     {
+      "login": "saglann",
+      "name": "saglann",
+      "title": "CK 2v2 | 17 | !sens !buena !guapo !pc !Saglan | @saglann",
+      "viewers": 11,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_saglann-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/683bda7f-aff8-4c71-a180-5fc10cb03cc4-profile_image-300x300.png",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "thekrith",
+      "name": "TheKritH",
+      "title": "5 DIAS MANDO OMEGAAAA    MUSIC& THEKRITH / SNIPING BROOO NO PRO PROPLAYER;) /  MAÑANA EXTENSIBLE ? NOOOOOO XD",
+      "viewers": 6,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thekrith-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/5a7e0498-a43d-4c79-8e5b-c481dfff6a4d-profile_image-300x300.jpeg",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "itibuuttv",
+      "name": "iTibuuTTV",
+      "title": "WARZONE PA JODER UN RATO",
+      "viewers": 6,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_itibuuttv-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/62e9d6a4-bac0-4d24-a43f-67b72cf7a808-profile_image-300x300.png",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "zswaggysir",
+      "name": "zSwaggysir",
+      "title": "Tourney$ | wagers | Short Stream",
+      "viewers": 5,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zswaggysir-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/4a0c53a6-f5e2-4e4c-a994-ae3e90a80ab3-profile_image-300x300.jpeg",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "tyn_house",
+      "name": "Tyn_House",
+      "title": "🔥POV TOP 250 GRIND | TOURNAMENTS EVERY DAY & !PC !SENS !CONTROLLER !DEADZONE",
+      "viewers": 5,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tyn_house-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9a6580d9-fc79-4ab8-ab60-4f038039322e-profile_image-300x300.png",
+      "game": "Call of Duty: Warzone"
+    },
+    {
       "login": "ttv_sone89",
       "name": "ttv_sone89",
       "title": "🔴EN VIVO |  1 SUB= 8 FLEXIONES ¿HABRA ENFADOS?💯🔞💯 !REDES !DISCORD DANDOLE DURO!",
-      "viewers": 8,
+      "viewers": 4,
       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ttv_sone89-440x248.jpg",
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/509d46dd-1140-40d6-a774-9ec6fe7424e2-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     },
     {
-      "login": "bydelamo17",
-      "name": "bydelamo17",
-      "title": "Hablemos un rato",
-      "viewers": 8,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bydelamo17-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/19dcb5f1-f266-4bbe-9fcd-5408e0befb17-profile_image-300x300.png",
+      "login": "ariwz_",
+      "name": "ariwz_",
+      "title": "cmg",
+      "viewers": 4,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ariwz_-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/4495fc2b-cf22-47b7-8eda-b8cc2067d6fe-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     },
     {
-      "login": "juanchoovl",
-      "name": "juanchoovl",
-      "title": "❗🏆torneo CK 1vs1 150 gtd  ❗🏆 |!pc |!sens |!opti",
-      "viewers": 7,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_juanchoovl-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/4a3573ce-af8e-49c2-9f96-ebf93c047b4c-profile_image-300x300.png",
-      "game": "Call of Duty: Warzone"
-    },
-    {
-      "login": "gerobeta",
-      "name": "gerobeta",
-      "title": "TORNEO 1V1 X 150 USD!!!!! ! !pc",
-      "viewers": 6,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gerobeta-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9a0b7eec-1b61-4571-bd29-234da7657c0c-profile_image-300x300.jpeg",
-      "game": "Call of Duty: Warzone"
-    },
-    {
-      "login": "wipirdz",
-      "name": "WipiRDz",
-      "title": "🔞🧿🔫WARZONe🔫+RUTIS MX🚚 @WipiRDz 🧿🔹,!comandos..ᵐᵒʳᵉ🔮🇩🇴🔹",
-      "viewers": 6,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wipirdz-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f58866fc-6b9e-4494-a66d-a4d1def90d51-profile_image-300x300.png",
-      "game": "Call of Duty: Warzone"
-    },
-    {
-      "login": "joserramallorca",
-      "name": "joserramallorca",
-      "title": "Configurando TODO \"esto es una ODISEA\" AAAAAH",
-      "viewers": 5,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_joserramallorca-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/08740de4-7a63-412b-9007-ed8e00f8b92c-profile_image-300x300.png",
-      "game": "Call of Duty: Warzone"
-    },
-    {
-      "login": "dnaizx",
-      "name": "dnaizx",
-      "title": "Nzzx",
-      "viewers": 1,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dnaizx-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/33c77a32-a271-46cb-a609-e557f0db180d-profile_image-300x300.jpeg",
-      "game": "Call of Duty: Warzone"
-    },
-    {
-      "login": "by_ariaxx",
-      "name": "by_ariaxx",
-      "title": "ig: andres.festo / tiktok: byariaxx",
-      "viewers": 1,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_by_ariaxx-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/d2a8f462-f08c-4a9d-8f55-03646131c215-profile_image-300x300.png",
+      "login": "tiogollum",
+      "name": "tiogollum",
+      "title": "18 / Oxidado!!",
+      "viewers": 3,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tiogollum-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/5225586e-d1a0-4497-937c-a6b7fac8413c-profile_image-300x300.jpeg",
       "game": "Call of Duty: Warzone"
     }
   ]
