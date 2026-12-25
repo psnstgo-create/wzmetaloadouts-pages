@@ -2,114 +2,105 @@
   "schemaVersion": 1,
   "status": "ok",
   "language": "es",
-  "generado": "2026-12-25T07:06:12Z",
+  "generado": "2026-12-25T14:43:27Z",
   "streams": [
-    {
-      "login": "titopower_",
-      "name": "TitoPower_",
-      "title": "🔴LIVE |FRENA A JUGAR DESDE PS5 🇩🇴",
-      "viewers": 127,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_titopower_-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/86e791e0-aa72-41fd-a160-e57bda92f260-profile_image-300x300.png",
-      "game": "Call of Duty: Warzone"
-    },
     {
       "login": "winghaven",
       "name": "Winghaven",
       "title": "🔴 TORNEOS DE WARZONE 24/7 - ROAD TO MUNDIAL 2027 !cine !torneo",
-      "viewers": 102,
+      "viewers": 138,
       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_winghaven-440x248.jpg",
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/winghaven-profile_image-e460c2f839357ebb-300x300.jpeg",
       "game": "Call of Duty: Warzone"
     },
     {
-      "login": "adriidelmar",
-      "name": "adriidelmar",
-      "title": "✨Feliz Navidad mis bobissss!!!!✨ |Follower goal 7k 💖| !etsy !id !redes !paypal 🔥 [ESP/ENG] 💖",
-      "viewers": 24,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_adriidelmar-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a8b1e899-dc5a-4680-915d-a89df4640b86-profile_image-300x300.png",
+      "login": "goldrogerxxx",
+      "name": "goldrogerxxx",
+      "title": "Unas manqueaditas al cod",
+      "viewers": 12,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_goldrogerxxx-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/aa1d696b-9475-4234-927b-93e667bf7ea7-profile_image-300x300.png",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "vmrrob",
+      "name": "vMrROB",
+      "title": "FELIZ NAVIDAD GENTE | @berserkersclan | !tipsy !hdopti | @vmrrob",
+      "viewers": 10,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vmrrob-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a7878b8b-9f7f-48b7-8159-7a2697bcc60f-profile_image-300x300.png",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "hadez_p1",
+      "name": "Hadez_P1",
+      "title": "Chupi stream navideño porque no hay rankeds🗣️🔥",
+      "viewers": 4,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hadez_p1-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/61e9b2fc-a2b9-4661-962f-85fad6a1371d-profile_image-300x300.png",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "madmanutv",
+      "name": "MadManuTV",
+      "title": "🔴FELIZ NAVIDAD 🎄 👑 JUGAMOS COD O JUGAMOS LO QUE NOS DEJO PAPA NOEL ? 👑   @madmanutv",
+      "viewers": 3,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_madmanutv-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/b1e72def-1bc6-47b1-abc0-b37892eb60a1-profile_image-300x300.png",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "bananotv3",
+      "name": "bananotv3",
+      "title": "Partiditas",
+      "viewers": 3,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bananotv3-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/680f2d7b-62fe-4d2c-ba14-c0e885eb1411-profile_image-300x300.jpeg",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "mr_gervacio",
+      "name": "Mr_Gervacio",
+      "title": "🧉🔥 Mr_Gervacio 🔥🧉[1/2 G] ☢️🚨   🚨☢️",
+      "viewers": 2,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mr_gervacio-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/5bc2c614-7f50-48bc-bc6c-b3beb385a3f7-profile_image-300x300.png",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "raymondrb",
+      "name": "raymondrb",
+      "title": "🇩🇴 FELIZ  NAVIDAD RESURGIMIENTO 🔥 Warzone en español | ¡Entra y juega conmigo!",
+      "viewers": 1,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raymondrb-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8c774417-8058-46d5-8fc7-cb59a809dbb9-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     },
     {
       "login": "loganjorel",
       "name": "loganjorel",
       "title": "EXTENSIBLE ANUAL DIA 15⛄🎅🏻🎄!precios",
-      "viewers": 21,
+      "viewers": 1,
       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_loganjorel-440x248.jpg",
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/b1584cbd-f895-4726-b880-52233b5b1fb9-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     },
     {
-      "login": "slifeeerr",
-      "name": "slifeeerr",
-      "title": "$150 GTD 1v1 Hajin Kill Racen y Challs / !sens !pc",
-      "viewers": 21,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_slifeeerr-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/25331784-137f-4ace-b9eb-d4801a9e9d1c-profile_image-300x300.png",
-      "game": "Call of Duty: Warzone"
-    },
-    {
-      "login": "aandreaa_18",
-      "name": "aandreaa_18",
-      "title": "✨🎄FELIZ NAVIDAD🎄✨MI PRIMER CHUPISTREAM🥴✨| 🧸!redes / !discord / !paypal 🎀",
-      "viewers": 20,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aandreaa_18-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/2c8a1817-71d7-4b6a-a475-84b2009b9070-profile_image-300x300.png",
-      "game": "Call of Duty: Warzone"
-    },
-    {
-      "login": "asisgud",
-      "name": "asisgud",
-      "title": "Torneo 1v1 Hajin x $100 I #ON?💛",
-      "viewers": 12,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asisgud-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/7b4058c6-6662-4e79-ba01-c6c862fca014-profile_image-300x300.jpeg",
-      "game": "Call of Duty: Warzone"
-    },
-    {
-      "login": "juanchoovl",
-      "name": "juanchoovl",
-      "title": "❗🏆Torneo 2v2 by kenton💲500 |!pc |!sens |!bracket",
-      "viewers": 7,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_juanchoovl-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/4a3573ce-af8e-49c2-9f96-ebf93c047b4c-profile_image-300x300.png",
-      "game": "Call of Duty: Warzone"
-    },
-    {
-      "login": "nicoliniuzu",
-      "name": "NicoliniUzu",
-      "title": "JINGLE BALL JINGLE BALL JINGLE MODAFOKA",
-      "viewers": 6,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nicoliniuzu-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/67f7a7da-1f46-4d2d-893b-9a6f5fb8655d-profile_image-300x300.png",
-      "game": "Call of Duty: Warzone"
-    },
-    {
-      "login": "mshela_",
-      "name": "MsHela_",
-      "title": "FELIZ NAVIDAD 🎄 // NUEVOS SONIDOS 🔊 // CHUPI STREAM 🎮 // 2026",
-      "viewers": 6,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mshela_-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/c2c2fcbd-1f61-42a0-8751-8a447c27e92a-profile_image-300x300.png",
-      "game": "Call of Duty: Warzone"
-    },
-    {
-      "login": "yoshwick",
-      "name": "YoshWick",
-      "title": "Wz navideño",
-      "viewers": 4,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yoshwick-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/d961a590-2e37-4642-b017-94c85ddd4709-profile_image-300x300.png",
-      "game": "Call of Duty: Warzone"
-    },
-    {
-      "login": "miterio13",
-      "name": "Miterio13",
-      "title": "jugando con los viejos amigos !war !attack !spawntanks !shoot  18+  12/24/26",
+      "login": "galindor",
+      "name": "Galindor",
+      "title": "GRINDED WARZONE CONSOLE KING",
       "viewers": 1,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miterio13-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/5f5da2eb-45a7-448e-94c2-06b0a3477732-profile_image-300x300.png",
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galindor-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/35bf5a30-93f7-4e5d-95f3-b498eda18d2e-profile_image-300x300.png",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "zorly_14",
+      "name": "zorly_14",
+      "title": "Reviviendo Warzon",
+      "viewers": 1,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zorly_14-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3c63d236-8866-49c3-aa88-420147635a33-profile_image-300x300.jpeg",
       "game": "Call of Duty: Warzone"
     }
   ]
