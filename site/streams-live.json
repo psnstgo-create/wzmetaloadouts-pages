@@ -2,78 +2,60 @@
   "schemaVersion": 1,
   "status": "ok",
   "language": "es",
-  "generado": "2027-01-01T20:34:19Z",
+  "generado": "2027-01-02T01:37:04Z",
   "streams": [
-    {
-      "login": "goatclamp",
-      "name": "GoatClamp",
-      "title": "BONO DE AÑO NUEVO / TORNEO A LAS 2PM | Redes: @GoatClamp",
-      "viewers": 129,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_goatclamp-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/d812d829-56b5-4418-92e8-0ec95f9110e4-profile_image-300x300.png",
-      "game": "Call of Duty: Warzone"
-    },
     {
       "login": "winghaven",
       "name": "Winghaven",
       "title": "🔴 TORNEOS DE WARZONE 24/7 - ROAD TO MUNDIAL 2027 !cine !torneo",
-      "viewers": 122,
+      "viewers": 134,
       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_winghaven-440x248.jpg",
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/winghaven-profile_image-e460c2f839357ebb-300x300.jpeg",
       "game": "Call of Duty: Warzone"
     },
     {
-      "login": "eldreamstv",
-      "name": "eldreamstv",
-      "title": "FELIZ AÑO 2027! UNBOXING NUEVO CONTROL🎮",
-      "viewers": 108,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_eldreamstv-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1f555215-1a67-49e4-b6d5-dc6b8a88aca6-profile_image-300x300.png",
+      "login": "regutv",
+      "name": "Regutv",
+      "title": "Stream 2027, un año mas chalecos",
+      "viewers": 54,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_regutv-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/4f725502-f6e3-46a9-a552-bdd847712b68-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     },
     {
       "login": "slifeeerr",
       "name": "slifeeerr",
-      "title": "🎉Happy New Year! 🎉$175 GTD 2v2 Hajin w/ Asis / !sens !pc !meta",
-      "viewers": 46,
+      "title": "🎉Happy New Year! 🎉$150 GTD 2v2 Hajin w/ Asis / !sens !pc !meta",
+      "viewers": 34,
       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_slifeeerr-440x248.jpg",
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/25331784-137f-4ace-b9eb-d4801a9e9d1c-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     },
     {
-      "login": "flopardo39",
-      "name": "flopardo39",
-      "title": "primera partidita del año buenas tardess",
-      "viewers": 40,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_flopardo39-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a59ae08e-9f69-40aa-916c-827ce7b09705-profile_image-300x300.png",
-      "game": "Call of Duty: Warzone"
-    },
-    {
       "login": "asisgud",
       "name": "asisgud",
-      "title": "Torneo 2v2 Hajin x $175 BO3 w/ Slifer l !age !deadzone !sens !control l #ON?💛",
-      "viewers": 22,
+      "title": "Torneo 2v2 Hajin x $150 w/ Slifer l !age !deadzone !sens !control l #ON?💛",
+      "viewers": 23,
       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asisgud-440x248.jpg",
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/7b4058c6-6662-4e79-ba01-c6c862fca014-profile_image-300x300.jpeg",
       "game": "Call of Duty: Warzone"
     },
     {
-      "login": "rickystrikisoficial",
-      "name": "RickystrikisOficial",
-      "title": "🔥🐦‍🔥 Feliz anio nuevo! Jugando con subs 🔥🐦‍🔥  @phoenixarenagaming",
-      "viewers": 16,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rickystrikisoficial-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e2860d10-17a9-4496-b780-4b308a4b4d84-profile_image-300x300.png",
+      "login": "saglann",
+      "name": "saglann",
+      "title": "CK 2v2🐧 | 17 | !sens !buena !guapo !pc !Saglan | @saglann",
+      "viewers": 21,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_saglann-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/69f4553c-5373-4e2a-8f5e-0f2ec0102f1c-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     },
     {
-      "login": "itsyagamii",
-      "name": "itsyagamii",
-      "title": "Un poquito de warzone y veremos que mas",
-      "viewers": 14,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_itsyagamii-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/aea09a65-5d21-4069-b5b6-91df0df5928b-profile_image-300x300.png",
+      "login": "xaxolaleyendachilenax",
+      "name": "xaxolaleyendachilenax",
+      "title": "ULTIMO STREAM DEL 2026! GRACIAS A TODOS POR SU APOYO",
+      "viewers": 20,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xaxolaleyendachilenax-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a307cf62-2828-4c06-9ac4-7d863e527619-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     },
     {
@@ -86,30 +68,48 @@
       "game": "Call of Duty: Warzone"
     },
     {
-      "login": "vmrrob",
-      "name": "vMrROB",
-      "title": "BENDICIONES PARA TODOS EN ESTE 2027 | @berserkersclan | !tipsy !hdopti | @vmrrob",
-      "viewers": 7,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vmrrob-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a7878b8b-9f7f-48b7-8159-7a2697bcc60f-profile_image-300x300.png",
+      "login": "demonbunnyy",
+      "name": "demonbunnyy",
+      "title": "un manco les desea FELIZ AÑO NUEVOOO",
+      "viewers": 10,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_demonbunnyy-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1b712f17-65e2-4309-861c-8c33f5e515b8-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     },
     {
-      "login": "kikoelmago",
-      "name": "kikoelmago",
-      "title": "RANKEDS Y TORNEOS, FELIZ AÑO HACIENDO EARNING CHECK POLILLA ATOMICA",
-      "viewers": 7,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kikoelmago-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/dfac2030-1afc-4c43-988d-3e68c46f63a7-profile_image-300x300.png",
+      "login": "mshela_",
+      "name": "MsHela_",
+      "title": "SUPER CHILL - JUST GAMING",
+      "viewers": 9,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mshela_-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/c2c2fcbd-1f61-42a0-8751-8a447c27e92a-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     },
     {
-      "login": "artax77live",
-      "name": "Artax77Live",
-      "title": "PRIMERAS PARTIDAS 2027, WARZONE",
+      "login": "aleggs0",
+      "name": "Aleggs0",
+      "title": "CK 1v1  | w | !redes",
+      "viewers": 6,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aleggs0-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/6d864548-91ae-40d5-ac71-722a3f4fa776-profile_image-300x300.png",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "pupusa__",
+      "name": "pupusa__",
+      "title": "F3",
       "viewers": 4,
-      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_artax77live-440x248.jpg",
-      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/dda9a3a8-5b73-4340-9651-226f61617472-profile_image-300x300.png",
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pupusa__-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/964214ef-0c27-461f-b382-fc0f72c3b618-profile_image-300x300.png",
+      "game": "Call of Duty: Warzone"
+    },
+    {
+      "login": "garbag3tv",
+      "name": "garbag3tv",
+      "title": "WE BACK X2 2027  | CHAT ON | DROPS ON | 🔥🇵🇷",
+      "viewers": 4,
+      "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_garbag3tv-440x248.jpg",
+      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/5b814747-2c50-4564-a515-dc8ad39f5dfd-profile_image-300x300.png",
       "game": "Call of Duty: Warzone"
     }
   ]
